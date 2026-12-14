@@ -1,0 +1,31 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+
+# Konfigurasi rahasia (buat dari file *.example.*)
+lib/config.dart
+lib/config/mqtt_config.dart
+esp32/smartlock_mqtt_receiver/secrets.h
+
+# Android/Gradle
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/key.properties
+*.jks
+*.keystore
+
+# IDE dan OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Log
+*.log
